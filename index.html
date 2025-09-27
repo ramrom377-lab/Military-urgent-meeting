@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noticias sobre reunión de generales en EE.UU.</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #1a202c;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    header p {
+      margin: 0.2rem 0;
+    }
+    #ultima-actualizacion {
+      background: #2d3748;
+      color: #fbd38d;
+      font-size: 0.9rem;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    #refresh-btn {
+      display: inline-block;
+      margin: 1rem auto;
+      padding: 0.6rem 1.2rem;
+      background: #1a73e8;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    #refresh-btn:hover {
+      background: #1558b0;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      color: #1a202c;
+    }
+    .card small {
+      color: #666;
+    }
+    .card p {
+      line-height: 1.6;
+    }
+    a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Noticias sobre reunión de generales en EE.UU.</h1>
+    <p>Últimas actualizaciones y filtraciones</p>
+  </header>  <div id="ultima-actualizacion">
+    Última actualización: <span id="fecha"></span>
+  </div>  <div style="text-align: center;">
+    <button id="refresh-btn">Actualizar noticias</button>
+  </div>  <main id="noticias">
+    <div class="card">
+      <h2>Filtraciones recientes: énfasis en disciplina y ethos guerrero</h2>
+      <small>27 de septiembre 2025</small>
+      <p>Según <a href="https://www.politico.com/news/2025/09/26/hegseth-meeting-details-00582791" target="_blank">Politico</a>, la reunión podría girar en torno a reforzar normas de disciplina, aseo, uniformes y un “ethos guerrero” más estricto. Se especula que Hegseth exigirá alineamiento total de la cúpula militar.</p>
+    </div><div class="card">
+  <h2>Caos logístico y críticas internas</h2>
+  <small>27 de septiembre 2025</small>
+  <p>El <a href="https://www.washingtonpost.com/national-security/2025/09/26/hegseth-generals-meeting-warrior-speech/" target="_blank">Washington Post</a> reporta que muchos oficiales recibieron la orden con sorpresa, generando problemas logísticos por el poco tiempo de aviso. Analistas critican que sacar a tantos mandos de sus puestos es riesgoso.</p>
+</div>
+
+<div class="card">
+  <h2>Trump y JD Vance en desacuerdo</h2>
+  <small>27 de septiembre 2025</small>
+  <p>El vicepresidente JD Vance minimizó la reunión, diciendo que no es inusual. Trump, en cambio, dijo que es “un gran tema” y sugirió que podría incluir exhibiciones de armamento y discusiones sobre nuevas armas (<a href="https://www.newsweek.com/trump-contradicts-vance-over-hegseths-mystery-meeting-with-top-generals-10787094" target="_blank">Newsweek</a>).</p>
+</div>
+
+  </main>  <script>
+    function actualizarFecha() {
+      const fechaElemento = document.getElementById("fecha");
+      const ahora = new Date();
+      const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit'};
+      fechaElemento.textContent = ahora.toLocaleDateString('es-ES', opciones);
+    }
+
+    document.getElementById("refresh-btn").addEventListener("click", () => {
+      actualizarFecha();
+      // En un futuro aquí se podrían recargar noticias dinámicamente
+      alert("Noticias actualizadas (ejemplo). La hora se ha refrescado.");
+    });
+
+    actualizarFecha();
+  </script></body>
+</html>
